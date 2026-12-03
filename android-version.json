@@ -1,7 +1,7 @@
 {
   "versionCode": 62,
   "versionName": "0.1.61",
-  "url": "https://github.com/victivestudio-ux/picdrop-downloads/releases/download/android-v0.1.61/Picdrop-0.1.61.apk",
+  "url": "https://github.com/victivestudio-ux/picdrop-releases/releases/download/android-v0.1.61/Picdrop-0.1.61.apk",
   "notes": "• Perbaikan \"duplikat\" palsu — foto/video yang belum pernah diupload tidak lagi salah ditandai duplikat\n• File yang macet setelah ditekan \"Hentikan\" sekarang bisa dilanjut normal lewat Ulangi Gagal\n• Preview video lebih halus, sesuai hasil upload di web/Picdrop desktop",
   "mandatory": false
 }
