@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "0.1.57",
-  "url": "https://github.com/victivestudio-ux/picdrop-downloads/releases/download/android-v0.1.57/Picdrop-0.1.57.apk",
-  "notes": "🔧 Update penting — mohon segera update\n• Perbaikan: tombol \"Nyalakan tethering\" yang tidak merespons sama sekali di v0.1.56 sekarang sudah berfungsi normal\n• Ganjil/Genap kini juga berfungsi saat tethering — foto genap ditahan sampai jam yang diisi, bukan ikut terupload langsung",
-  "mandatory": true
+  "versionCode": 62,
+  "versionName": "0.1.61",
+  "url": "https://github.com/victivestudio-ux/picdrop-downloads/releases/download/android-v0.1.61/Picdrop-0.1.61.apk",
+  "notes": "• Perbaikan \"duplikat\" palsu — foto/video yang belum pernah diupload tidak lagi salah ditandai duplikat\n• File yang macet setelah ditekan \"Hentikan\" sekarang bisa dilanjut normal lewat Ulangi Gagal\n• Preview video lebih halus, sesuai hasil upload di web/Picdrop desktop",
+  "mandatory": false
 }
