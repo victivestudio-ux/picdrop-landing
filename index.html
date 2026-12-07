@@ -247,6 +247,7 @@
   .price-card.popular .per{color:#B7C2CE}
   .popular-tag{position:absolute;top:14px;left:20px;background:var(--bib);color:var(--bib-ink);font-weight:700;font-size:11.5px;padding:3px 11px;border-radius:999px}
   .pricing-note{margin-top:20px;color:var(--muted);font-size:14.5px}
+  #harga-bundle .pricing-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
   @media (max-width:1040px){ .pricing-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
   @media (max-width:700px){ .pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
   @media (max-width:440px){ .pricing-grid{grid-template-columns:1fr} .price-card{padding-top:24px} .price-card.popular{padding-top:46px} }
@@ -721,6 +722,7 @@
     <div class="tabs reveal">
       <button class="tab-btn active" data-tabgroup="harga" data-tab="desktop">Windows &amp; Mac</button>
       <button class="tab-btn" data-tabgroup="harga" data-tab="android">Android</button>
+      <button class="tab-btn" data-tabgroup="harga" data-tab="bundle">Bundle</button>
     </div>
 
     <div class="tab-panel active" data-tabgroup="harga" id="harga-desktop">
@@ -741,7 +743,17 @@
         <div class="price-card"><h4>6 Bulan</h4><div class="amount">Rp375rb</div><div class="per">≈ Rp62.500/bulan. Musim event aman.</div><a class="btn btn-ghost btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20lisensi%20Picdrop%20Android%206%20Bulan." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
         <div class="price-card"><h4>1 Tahun</h4><div class="amount">Rp750rb</div><div class="per">≈ Rp62.500/bulan, dibayar sekali.</div><a class="btn btn-ghost btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20lisensi%20Picdrop%20Android%201%20Tahun." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
       </div>
-      <p class="pricing-note">Mau dua-duanya? Ada kode bundel Windows + Android (1 kode, 2 device): 1 Bulan Rp150.000 (hemat 25rb) · 2 Bulan Rp265.000 (hemat 35rb) · 6 Bulan Rp775.000 (hemat 100rb) · 1 Tahun Rp1.550.000 (hemat 200rb) — <a href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20tanya%20kode%20bundel%20Windows%20%2B%20Android." target="_blank" rel="noopener" style="color:var(--teal);font-weight:600;text-decoration:underline;text-underline-offset:3px">chat admin untuk klaim</a>.</p>
+      <p class="pricing-note">Mau dua-duanya? Lihat tab <strong>Bundle</strong> — 1 kode buat 2 device, lebih hemat dibanding beli terpisah.</p>
+    </div>
+
+    <div class="tab-panel" data-tabgroup="harga" id="harga-bundle">
+      <div class="pricing-grid reveal">
+        <div class="price-card"><h4>1 Bulan</h4><div class="amount">Rp150rb</div><div class="per">Hemat Rp25rb dibanding beli terpisah.</div><a class="btn btn-ghost btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20bundel%20Windows%20%2B%20Android%201%20Bulan." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
+        <div class="price-card"><h4>2 Bulan</h4><div class="amount">Rp265rb</div><div class="per">Hemat Rp35rb dibanding beli terpisah.</div><a class="btn btn-ghost btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20bundel%20Windows%20%2B%20Android%202%20Bulan." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
+        <div class="price-card popular"><span class="popular-tag">Populer</span><h4>6 Bulan</h4><div class="amount">Rp775rb</div><div class="per">Hemat Rp100rb dibanding beli terpisah. Musim event aman.</div><a class="btn btn-primary btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20bundel%20Windows%20%2B%20Android%206%20Bulan." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
+        <div class="price-card"><h4>1 Tahun</h4><div class="amount">Rp1,55jt</div><div class="per">Hemat Rp200rb dibanding beli terpisah, dibayar sekali.</div><a class="btn btn-ghost btn-block btn-sm" href="https://wa.me/6287722121222?text=Halo%2C%20saya%20mau%20pesan%20bundel%20Windows%20%2B%20Android%201%20Tahun." target="_blank" rel="noopener">Pesan via WhatsApp</a></div>
+      </div>
+      <p class="pricing-note">1 kode lisensi aktif di 2 device sekaligus — 1 Windows/Mac + 1 Android.</p>
     </div>
 
     <p class="pricing-note">Belum yakin? Mulai dari trial 2 hari, tanpa kartu kredit.</p>
