@@ -3,5 +3,5 @@
     "versionName": "0.1.63",
     "url": "https://github.com/victivestudio-ux/picdrop-releases/releases/download/android-v0.1.63/Picdrop-0.1.63.apk",
     "notes": "• Kamera (WiFi) BARU — HP bisa jadi server tanpa kabel buat kamera yang punya fitur FTP Transfer bawaan (Nikon/Canon/Sony terbaru), halaman terpisah dari Tethering (USB)\n• Jadwal Lari BARU — kalender event lari se-Indonesia, bisa difilter per kota/provinsi, buat bantu rencanain penempatan fotografer\n• Analisis Foto — batas tampil 200 foto dihapus, semua foto konfirm sekarang bisa dilihat\n• Analisa Event — hasil scan sekarang muncul di popup & langsung nampilin total foto event, tombol Riwayat dihapus biar selalu realtime",
-    "mandatory": false
+    "mandatory": true
 }
